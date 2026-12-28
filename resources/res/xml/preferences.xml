@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditTextPreference
+        android:persistent="false"
+        android:enabled="false"
+        android:title="@string/defaultGuestId"
+        android:selectable="false"
+        android:key="GuestID"
+        android:summary="@string/defaultNoId"
+        android:shouldDisableView="false"/>
+    <EditTextPreference
+        android:persistent="false"
+        android:enabled="false"
+        android:title="@string/defaultSocialId"
+        android:selectable="false"
+        android:key="SocialID"
+        android:summary="@string/defaultNoId"
+        android:shouldDisableView="false"/>
+    <Preference
+        android:layout="@layout/default_clear_data_button"
+        android:title="Clear Data"/>
+</PreferenceScreen>

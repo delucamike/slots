@@ -1,0 +1,24 @@
+###### Class com.helpshift.common.domain.F (com.helpshift.common.domain.F)
+.class public abstract Lcom/helpshift/common/domain/F;
+.super Ljava/lang/Object;
+.source "F.java"
+
+
+# instance fields
+.field public cause:Ljava/lang/Throwable;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract f()V
+.end method

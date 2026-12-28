@@ -1,0 +1,32 @@
+###### Class com.helpshift.android.commons.downloader.contracts.DownloadRequestedFileInfo (com.helpshift.android.commons.downloader.contracts.DownloadRequestedFileInfo)
+.class public Lcom/helpshift/android/commons/downloader/contracts/DownloadRequestedFileInfo;
+.super Ljava/lang/Object;
+.source "DownloadRequestedFileInfo.java"
+
+
+# instance fields
+.field public final contentType:Ljava/lang/String;
+
+.field public final isSecured:Z
+
+.field public final url:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;ZLjava/lang/String;)V
+    .registers 4
+
+    .line 8
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 9
+    iput-object p1, p0, Lcom/helpshift/android/commons/downloader/contracts/DownloadRequestedFileInfo;->url:Ljava/lang/String;
+
+    .line 10
+    iput-boolean p2, p0, Lcom/helpshift/android/commons/downloader/contracts/DownloadRequestedFileInfo;->isSecured:Z
+
+    .line 11
+    iput-object p3, p0, Lcom/helpshift/android/commons/downloader/contracts/DownloadRequestedFileInfo;->contentType:Ljava/lang/String;
+
+    return-void
+.end method

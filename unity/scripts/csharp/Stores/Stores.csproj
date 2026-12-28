@@ -1,0 +1,61 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Stores</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="Il2CppDummyDll">
+      <HintPath>../../il2cpp/DummyDll/Il2CppDummyDll.dll</HintPath>
+    </Reference>
+    <Reference Include="Purchasing.Common">
+      <HintPath>../../il2cpp/DummyDll/Purchasing.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.Purchasing">
+      <HintPath>../../il2cpp/DummyDll/UnityEngine.Purchasing.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>../../il2cpp/DummyDll/UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="ChannelPurchase">
+      <HintPath>../../il2cpp/DummyDll/ChannelPurchase.dll</HintPath>
+    </Reference>
+    <Reference Include="winrt">
+      <HintPath>../../il2cpp/DummyDll/winrt.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>../../il2cpp/DummyDll/System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>../../il2cpp/DummyDll/UnityEngine.UnityWebRequestModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestWWWModule">
+      <HintPath>../../il2cpp/DummyDll/UnityEngine.UnityWebRequestWWWModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Apple">
+      <HintPath>../../il2cpp/DummyDll/Apple.dll</HintPath>
+    </Reference>
+    <Reference Include="Security">
+      <HintPath>../../il2cpp/DummyDll/Security.dll</HintPath>
+    </Reference>
+    <Reference Include="Tizen">
+      <HintPath>../../il2cpp/DummyDll/Tizen.dll</HintPath>
+    </Reference>
+    <Reference Include="FacebookStore">
+      <HintPath>../../il2cpp/DummyDll/FacebookStore.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>../../il2cpp/DummyDll/UnityEngine.UIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>../../il2cpp/DummyDll/UnityEngine.UI.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

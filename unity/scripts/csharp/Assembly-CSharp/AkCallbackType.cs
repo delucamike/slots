@@ -1,0 +1,56 @@
+using Il2CppDummyDll;
+
+[Token(Token = "0x2000980")]
+public enum AkCallbackType
+{
+	[Token(Token = "0x400302D")]
+	AK_EndOfEvent = 1,
+	[Token(Token = "0x400302E")]
+	AK_EndOfDynamicSequenceItem = 2,
+	[Token(Token = "0x400302F")]
+	AK_Marker = 4,
+	[Token(Token = "0x4003030")]
+	AK_Duration = 8,
+	[Token(Token = "0x4003031")]
+	AK_SpeakerVolumeMatrix = 16,
+	[Token(Token = "0x4003032")]
+	AK_Starvation = 32,
+	[Token(Token = "0x4003033")]
+	AK_MusicPlaylistSelect = 64,
+	[Token(Token = "0x4003034")]
+	AK_MusicPlayStarted = 128,
+	[Token(Token = "0x4003035")]
+	AK_MusicSyncBeat = 256,
+	[Token(Token = "0x4003036")]
+	AK_MusicSyncBar = 512,
+	[Token(Token = "0x4003037")]
+	AK_MusicSyncEntry = 1024,
+	[Token(Token = "0x4003038")]
+	AK_MusicSyncExit = 2048,
+	[Token(Token = "0x4003039")]
+	AK_MusicSyncGrid = 4096,
+	[Token(Token = "0x400303A")]
+	AK_MusicSyncUserCue = 8192,
+	[Token(Token = "0x400303B")]
+	AK_MusicSyncPoint = 16384,
+	[Token(Token = "0x400303C")]
+	AK_MusicSyncAll = 32512,
+	[Token(Token = "0x400303D")]
+	AK_MIDIEvent = 65536,
+	[Token(Token = "0x400303E")]
+	AK_CallbackBits = 1048575,
+	[Token(Token = "0x400303F")]
+	AK_EnableGetSourcePlayPosition = 1048576,
+	[Token(Token = "0x4003040")]
+	AK_EnableGetMusicPlayPosition = 2097152,
+	[Token(Token = "0x4003041")]
+	AK_EnableGetSourceStreamBuffering = 4194304,
+	[Token(Token = "0x4003042")]
+	AK_Monitoring = 536870912,
+	[Token(Token = "0x4003043")]
+	AK_AudioSourceChange = 587202560,
+	[Token(Token = "0x4003044")]
+	AK_Bank = 1073741824,
+	[Token(Token = "0x4003045")]
+	AK_AudioInterruption = 570425344
+}
